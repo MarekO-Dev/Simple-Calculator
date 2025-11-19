@@ -1,9 +1,24 @@
-class Solver():
-    
+class Solver:
+
     def __init__(self):
         
-        self.equation: str = ""
+        self.equation: list = [] 
+        self._target = None
+    
+    
+    def solve(self, ex):
+        solution = eval(ex)
+        if self._target is not None:
 
-    def parse_equation(self):
+            self._target.setText(str(solution))
+        return eval(ex)
 
-        pass 
+class Parser:
+
+    def __init__(self):
+
+        self.raw_equation: str = "" 
+
+    def parse(self):
+
+        pass        
